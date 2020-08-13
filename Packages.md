@@ -20,7 +20,7 @@ As of this writing, the design for this mod does not include an in-game user int
 
 For each assembly, create a .nuspec file.
 
-* **ID.** The package ID begins with CitiesSkylinesInsights to serve as a root namespace for differentiating packages for this project from other developers that may create similar packages based on the Cities: Skylines assemblies.
+* **ID.** The package ID is composed of CitiesSkylines and the name of the assembly the package contains.
 
 * **Version.** The package version should match the Cities: Skylines game version in which the source assemblies were released. It does not appear that the assemblies themselves follow a consistent versioning scheme. See https://skylines.paradoxwikis.com/Patches.
 
