@@ -22,7 +22,7 @@ For each assembly, create a .nuspec file.
 
 * **ID.** The package ID is composed of CitiesSkylines and the name of the assembly the package contains.
 
-* **Version.** The package version should match the Cities: Skylines game version in which the source assemblies were released. It does not appear that the assemblies themselves follow a consistent versioning scheme. See https://skylines.paradoxwikis.com/Patches.
+* **Version.** The package version should match the Cities: Skylines game version in which the source assemblies were released. It does not appear that the assemblies themselves follow a consistent versioning scheme. See [patches](https://skylines.paradoxwikis.com/Patches).
 
 * **Dependencies.** Include a dependency declaration for the target framework of the packaged assembly. Using a tool such as JetBrains dotPeek can help determine the required framework version.
 
