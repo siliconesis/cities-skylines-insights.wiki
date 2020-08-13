@@ -6,15 +6,15 @@ Cities: Skylines assemblies are found in this folder on Windows:
 
 * C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed
 
-The initial libraries that need to be made into packages are:
+The libraries that are packaged include:
 
 * Assembly-CSharp.dll
 * ColossalManaged.dll
 * ICities.dll
+* UnityEngine.dll
+* UnityEngine.UI.dll
 
-ICities.dll contains the `IUserMod` interface which is the base interface for all mods. It is not currently clear what functionality each assembly provides.
-
-As of this writing, the design for this mod does not include an in-game user interface. If this becomes part of the design, then additional assemblies need to be packaged.
+See [CS Assemblies](https://skylines.paradoxwikis.com/CS_Assemblies) in the Cities: Skylines developer guide for more information.
 
 ## Process
 
